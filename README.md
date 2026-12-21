@@ -595,4 +595,4 @@ python gen_station_codes.py      # 由 station_name.js 重新生成 station_code
 
 ## 10. License
 
-本项目仅用于技术演示与学习交流，**数据与算法供参考，请勿用于商业决策**。使用本项目时请遵守相关数据来源（12306、携程、地图服务等）的使用条款。
+本项目采用 MIT + NO CLAUDE License (MITNC-1.0) 许可，详见根目录 [LICENSE](LICENSE) 文件。使用本项目时请遵守相关数据来源（12306、携程、地图服务等）的使用条款；第三方数据与服务的权利归其各自权利人所有，不因本项目许可而改变。
